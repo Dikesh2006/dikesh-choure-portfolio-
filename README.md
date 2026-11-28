@@ -1,82 +1,222 @@
-# Dikesh Choure – Developer Portfolio
+# 👨‍💻 Dikesh Choure | Developer Portfolio
 
-A personal developer portfolio website for **Dikesh Choure**, a Computer Science Engineering student (Class of 2027) and aspiring Full Stack Developer based in Bhopal, Madhya Pradesh, India.
+<p align="center">
+  <b>Aspiring Full Stack Developer | CSE Student | MERN Stack Developer</b>
+</p>
 
-## About the Project
+<p align="center">
+  A modern, interactive, and responsive developer portfolio showcasing my journey,
+  technical skills, projects, and passion for building web applications.
+</p>
 
-This portfolio presents Dikesh Choure's developer journey, technical toolkit, featured projects, live GitHub activity, education, learning focus, resume, and contact details in a dark, editorial single-page web application built with Next.js App Router and TypeScript.
+---
 
-All portfolio copy, links, skills, projects, and journey milestones are centralized in `lib/portfolio-data.ts` for straightforward updates.
+## 🌐 About Me
 
-## Portfolio Features
+Hi, I'm **Dikesh Choure**, a Computer Science & Engineering student and aspiring Full Stack Developer from **Bhopal, Madhya Pradesh, India**.
 
-- **Cinematic Preloader**: Timed letter-reveal intro with `000–100%` progress counter, skip option, and reduced-motion bypass.
-- **Navigation & Mobile Drawer**: Fixed header with scroll blur, auto hide/reveal on scroll, active section highlighting, and an animated full-screen navigation drawer below `1024px`.
-- **Interactive 3D Hero**: Three.js scene with custom GLSL shaders and pointer/scroll-reactive particle field, paired with WebGL and `prefers-reduced-motion` fallbacks.
-- **Desktop Custom Cursor & Magnetic Controls**: Dual-layer dot and ring cursor with contextual labels (`pointer-events: none`), automatically disabled on touch devices and reduced-motion setups.
-- **Smooth Scrolling & Scroll Animations**: Lenis smooth scrolling synchronized with GSAP and ScrollTrigger.
-- **Developer Journey & Skills**: Scroll-driven 2023–2027 timeline, category-filterable Skills matrix (`Frontend`, `Backend`, `Database`, `Programming`, `Tools`) with an active inspector, and a continuous marquee band.
-- **Featured Projects & Case-Study Modal**: Interactive architectural UI previews and detail modals for **Hyper Local Event Hub**, **TractorConnect**, and **CivicConnect**.
-- **GitHub & LinkedIn Sections**: Live GitHub profile and recent repositories fetched via the public GitHub REST API, plus a dedicated LinkedIn connection card.
-- **Resume Section**: Server-checked availability endpoint (`/api/resume-status`) with live summary preview and direct **Download** / **View** actions for `public/resume/Dikesh-Choure-Resume.pdf`.
-- **Contact & Footer**: Direct `mailto:` trigger, one-click email copy, social links, dynamic copyright year, and smooth back-to-top navigation.
+I enjoy building modern web applications, exploring new technologies, solving programming problems, and turning ideas into functional digital experiences.
 
-## Technologies Used
+- 🎓 B.Tech in Computer Science & Engineering — 2027
+- 💻 Interested in Full Stack Web Development
+- 🚀 Focused on building real-world projects
+- 🌱 Currently improving my development and problem-solving skills
+- 📍 Bhopal, Madhya Pradesh, India
 
-- **Framework & Language**: Next.js 15 (App Router), React 19, TypeScript
-- **Styling**: Tailwind CSS v4 (`@tailwindcss/postcss`), `clsx`, `tailwind-merge`
-- **Animation & Smooth Scroll**: GSAP (`ScrollTrigger`), Framer Motion, Lenis
-- **3D & Icons**: Three.js (GLSL shaders), Lucide React
-- **Fonts**: `@fontsource/syne`, `@fontsource/space-grotesk`, `@fontsource/manrope`, `@fontsource/jetbrains-mono`
-- **Linting**: ESLint (`eslint-config-next`)
+---
 
-## Project Structure
+## ✨ Portfolio Features
+
+- 🎬 **Cinematic Preloader** — Animated intro with percentage progress and skip functionality.
+- 📱 **Responsive Navigation** — Mobile & tablet navigation drawer with smooth animations.
+- 🌌 **Interactive Hero Section** — 3D particle effects powered by Three.js and custom shaders.
+- 🖱️ **Custom Cursor** — Animated desktop cursor with interactive hover effects.
+- 🎞️ **Smooth Animations** — Scroll-based transitions using GSAP and ScrollTrigger.
+- 🧭 **Developer Journey** — Interactive timeline showcasing my learning journey from 2023 to 2027.
+- 🛠️ **Skills Section** — Interactive, categorized technical skills explorer.
+- 📂 **Projects Showcase** — Interactive project cards with detailed case-study modals.
+- 🐙 **GitHub Integration** — Displays GitHub profile information and recent repositories.
+- 🔗 **LinkedIn Section** — Professional networking and profile connection.
+- 📄 **Resume Section** — Preview, view, and download my resume.
+- 📬 **Contact Section** — Email, social links, and copy-email functionality.
+- ♿ **Accessibility Support** — Reduced-motion support and touch-device optimizations.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Hyper Local Event Hub
+A web-based platform concept for discovering local events, movies, venues, and booking experiences.
+
+**Key Features**
+- Movie listings
+- Event management
+- Hall management
+- User authentication
+- Booking workflow
+- Admin dashboard
+- MongoDB integration
+
+**Tech Stack:** React, Node.js, Express.js, MongoDB
+
+---
+
+### 2. TractorConnect
+An agriculture-focused service booking platform designed to connect farmers with tractor and field services.
+
+**Key Features**
+- Farmer service booking
+- Location-based field booking
+- Driver workflow
+- Work tracking
+- Admin dashboard
+- Service management
+
+**Tech Stack:** React, Node.js, Express.js, MongoDB
+
+---
+
+### 3. CivicConnect
+A Smart City digital platform concept designed to improve access to city services and provide a modern citizen-focused experience.
+
+**Key Features**
+- City services directory
+- Digital access to civic services
+- Service discovery
+- Status views
+- Responsive interface
+
+**Tech Stack:** React, JavaScript, Modern Web UI
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Tailwind CSS
+
+### Backend
+- Node.js
+- Express.js
+- REST APIs
+
+### Database
+- MongoDB
+- MySQL
+
+### Programming
+- Java
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Postman
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology (B.Tech)**  
+Computer Science & Engineering
+
+**Sagar Institute of Research & Technology – Excellence**  
+Bhopal, Madhya Pradesh
+
+**Graduation Year:** 2027
+
+---
+
+## 📈 My Journey
+
+| Year | Milestone |
+|---|---|
+| 2023 | Started my Computer Science Engineering journey |
+| 2024 | Built programming foundations and problem-solving skills |
+| 2025 | Explored Web Development and React |
+| 2026 | Started building full-stack projects and working with APIs & databases |
+| 2027 | Goal: Begin my professional journey as a Full Stack Developer |
+
+---
+
+## 📚 Currently Learning
+
+- Java & Object-Oriented Programming
+- Data Structures & Algorithms
+- Advanced React concepts
+- Full Stack Development
+- Backend Development
+- API Integration
+- Software Engineering fundamentals
+
+---
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the portfolio locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Dikesh2006/dikesh-choure-portfolio-.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd dikesh-choure-portfolio-
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start Development Server
+
+```bash
+npm run dev
+```
+
+### 5. Open in Browser
+
+```text
+http://localhost:3000
+```
+
+---
+
+## 📜 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the application for production |
+| `npm run start` | Run the production server |
+| `npm run lint` | Run ESLint checks |
+
+---
+
+## 📁 Project Structure
 
 ```text
 portfolio/
 ├── app/
-│   ├── api/
-│   │   └── resume-status/
-│   │       └── route.ts          # Checks if public/resume PDF exists
-│   ├── globals.css               # Global theme variables, fonts, cursor & overflow rules
-│   ├── icon.svg                  # Custom SVG favicon
-│   ├── layout.tsx                # Root layout, metadata, fonts, SmoothScroll & CustomCursor
-│   └── page.tsx                  # Main portfolio page assembling all sections
 ├── components/
-│   ├── About.tsx                 # Identity schematic, bio, and interests
-│   ├── Achievements.tsx          # Milestones & activities (data-driven)
-│   ├── Contact.tsx               # Email, copy-email, GitHub, and LinkedIn actions
-│   ├── CustomCursor.tsx          # Desktop dual-layer cursor
-│   ├── Education.tsx             # B.Tech CSE academic details
-│   ├── Footer.tsx                # Navigation, socials, wordmark, back-to-top
-│   ├── GitHubSection.tsx         # Live GitHub API profile & repositories showcase
-│   ├── Hero.tsx                  # Main hero headline, CTAs, and social links
-│   ├── HeroScene.tsx             # Three.js + GLSL shader background
-│   ├── Journey.tsx               # 2023–2027 developer timeline
-│   ├── Learning.tsx              # Currently learning topics list
-│   ├── LinkedInSection.tsx       # LinkedIn networking section
-│   ├── MagneticButton.tsx        # GSAP magnetic hover button/link wrapper
-│   ├── MobileMenu.tsx            # Animated mobile & tablet navigation drawer
-│   ├── Navbar.tsx                # Fixed navigation bar
-│   ├── Preloader.tsx             # Intro curtain reveal
-│   ├── ProjectCard.tsx           # Individual project showcase layout
-│   ├── ProjectModal.tsx          # Project detail dialog
-│   ├── Projects.tsx              # Featured projects section
-│   ├── ProjectVisual.tsx         # Interactive UI previews per project
-│   ├── ResumeSection.tsx         # Resume preview, view, and download section
-│   ├── Skills.tsx                # Filterable skills playground & inspector
-│   └── SmoothScrollProvider.tsx  # Lenis + GSAP ScrollTrigger integration
 ├── hooks/
-│   └── useGsap.ts                # React-safe GSAP context hook
 ├── lib/
-│   ├── animations.ts             # GSAP registration and reduced-motion helper
-│   ├── portfolio-data.ts         # Centralized portfolio data and links
-│   └── utils.ts                  # Class merging and URL placeholder helper
+│   ├── animations.ts
+│   ├── portfolio-data.ts
+│   └── utils.ts
 ├── public/
 │   ├── images/
 │   ├── projects/
 │   └── resume/
-│       └── Dikesh-Choure-Resume.pdf
 ├── eslint.config.mjs
 ├── next.config.ts
 ├── package.json
@@ -85,57 +225,56 @@ portfolio/
 └── tsconfig.json
 ```
 
-## Getting Started
+---
 
-### Prerequisites
+## 📱 Responsive Design
 
-- Node.js (v18 or higher recommended)
-- npm
+Designed to work across different screen sizes:
 
-### Installation & Local Development
+- 📱 Small Mobile — 320px
+- 📱 Mobile — 375px / 425px
+- 📟 Tablet — 768px
+- 💻 Laptop — 1024px
+- 🖥️ Desktop — 1440px+
 
-1. Clone the repository:
+Features include fluid typography, responsive layouts, optimized interactions for touch devices, and horizontal overflow prevention.
 
-   ```bash
-   git clone https://github.com/Dikesh2006/<repository-name>.git
-   cd portfolio
-   ```
+---
 
-2. Install dependencies:
+## 📬 Connect With Me
 
-   ```bash
-   npm install
-   ```
+<p align="center">
+  <a href="https://github.com/Dikesh2006">
+    <img src="https://img.shields.io/badge/GitHub-Dikesh2006-black?style=for-the-badge&logo=github" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/dikesh-choure-242b21301/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
 
-3. Run the development server:
+<p align="center">
+  <a href="mailto:dikeshchoure@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
 
-   ```bash
-   npm run dev
-   ```
+- **GitHub:** [@Dikesh2006](https://github.com/Dikesh2006)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/dikesh-choure-242b21301/)
+- **Email:** [dikeshchoure@gmail.com](mailto:dikeshchoure@gmail.com)
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+---
 
-## Available Scripts
+## 🎯 Career Goal
 
-Defined in `package.json`:
+My goal is to become a professional **Full Stack Developer**, continuously improve my technical skills, and contribute to real-world software products while growing as a software engineer.
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Starts the Next.js development server |
-| `npm run build` | Creates an optimized production build |
-| `npm run start` | Runs the compiled Next.js production server |
-| `npm run lint` | Runs Next.js ESLint checks |
+---
 
-## Responsive Design
+<p align="center">
+  <b>💡 Learn. Build. Improve. Repeat.</b>
+</p>
 
-The layout and typography are built for small mobile (`320px`), mobile (`375px`, `425px`), tablet (`768px`), small laptop (`1024px`), and desktop (`1440px`) viewports:
-
-- Fluid `clamp()` display typography and `whitespace-nowrap` rules keep the hero name on a single line on mobile and tablet screens while preserving the two-line stacked editorial headline on `1024px+` desktops.
-- `overflow-x: clip` and `min-width: 0` grid constraints prevent horizontal overflow across all breakpoints.
-- Touch devices automatically disable the custom cursor and heavy desktop parallax effects, and `prefers-reduced-motion` is respected across animations.
-
-## Contact
-
-- **LinkedIn**: [https://www.linkedin.com/in/dikesh-choure-242b21301/](https://www.linkedin.com/in/dikesh-choure-242b21301/)
-- **GitHub**: [https://github.com/Dikesh2006](https://github.com/Dikesh2006)
-- **Email**: [dikeshchoure@gmail.com](mailto:dikeshchoure@gmail.com)
+<p align="center">
+  ⭐ If you find my work interesting, feel free to explore my repositories and connect with me!
+</p>
