@@ -98,7 +98,7 @@ A Smart City digital platform concept designed to improve access to city service
 - JavaScript
 - React.js
 - Tailwind CSS
-
+- Antigravity
 ### Backend
 - Node.js
 - Express.js
@@ -116,6 +116,7 @@ A Smart City digital platform concept designed to improve access to city service
 - GitHub
 - VS Code
 - Postman
+- 
 
 ---
 
