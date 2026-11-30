@@ -221,6 +221,7 @@ export const portfolioData = {
       category: "FRONTEND",
       note: "Building UI components, props, and basic state hooks.",
     },
+    ,
     {
       name: "Tailwind CSS",
       category: "FRONTEND",
